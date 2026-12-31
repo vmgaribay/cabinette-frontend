@@ -161,25 +161,25 @@ export default function RankingTable({
                 </td>
                 <td className="table-cell">{idx + 1}</td>
                 <td className="table-cell">
-  <button
-    type="button"
-    aria-label={`Select site ${site.id}`}
-    onClick={(event) => {
-      event.stopPropagation();
-      setSelectedFeature({ type: "site", id: site.id });
-    }}
-    style={{
-      background: "none",
-      font: "inherit",
-      color: "inherit",
-      border: 0,
-      padding: 2,
-      cursor: "pointer",
-    }}
-  >
-    {site.id}
-  </button>
-</td>
+                  <button
+                    type="button"
+                    aria-label={`Select site ${site.id}`}
+                    onClick={(event) => {
+                      event.stopPropagation();
+                      setSelectedFeature({ type: "site", id: site.id });
+                    }}
+                    style={{
+                      background: "none",
+                      font: "inherit",
+                      color: "inherit",
+                      border: 0,
+                      padding: 2,
+                      cursor: "pointer",
+                    }}
+                  >
+                    {site.id}
+                  </button>
+                </td>
                 <td className="table-cell">{site.score.toFixed(3)}</td>
               </tr>
             ))

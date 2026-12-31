@@ -253,15 +253,12 @@
   flex: 1 1 auto;
   width: 330px;
   flex: 0 0 330px;
-
-
 }
 
 .map-layout .main-panel {
   flex: 1;
   height: 600px;
   min-width: 0;
-
 }
 
 @media (max-width: 750px) {
@@ -275,7 +272,7 @@
   }
 
   .map-layout .sidebar {
-   flex: 0 0 auto;
+    flex: 0 0 auto;
   }
 
   .map-layout .main-panel {

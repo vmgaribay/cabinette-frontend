@@ -175,7 +175,7 @@ export default function WeightsProxies({
         </select>
       </div>
       <div className="proxy-row">
-        <label htmlFor ="proximity-weight">Proximity Weight: </label>
+        <label htmlFor="proximity-weight">Proximity Weight: </label>
         <span>{proximityWeight}</span>
         <input
           id="proximity-weight"

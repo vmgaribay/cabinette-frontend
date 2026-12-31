@@ -463,7 +463,7 @@ export default function Home() {
               backdropFilter: "blur(2px)",
             }}
           >
-            <div >
+            <div>
               <FilteredMap
                 scoredSites={scoredSites}
                 selectedFeature={selectedFeature}
