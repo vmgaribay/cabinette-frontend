@@ -452,7 +452,7 @@ export default function Home() {
           <div
             style={{
               background:
-                "linear-gradient(135deg, rgba(var(--dark),0.92) 60%, rgba(var(--accent),0.10) 100%)",
+                "linear-gradient(120deg, rgba(var(--dark),0.92) 75%, rgba(var(--accent),0.10) 100%)",
               borderRadius: "24px",
               boxShadow: "0 8px 32px 0 rgba(31,38,135,0.25)",
               border: "1.5px solid rgba(var(--accent),0.18)",
@@ -463,7 +463,7 @@ export default function Home() {
               backdropFilter: "blur(2px)",
             }}
           >
-            <div style={{ width: "100%", maxWidth: "80vw", height: 600 }}>
+            <div>
               <FilteredMap
                 scoredSites={scoredSites}
                 selectedFeature={selectedFeature}
