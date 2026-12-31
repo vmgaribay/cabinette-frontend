@@ -60,7 +60,7 @@ export default function RankingTable({
 
   return (
     <div data-tour="rankings">
-      <h2 style={{ textAlign: "center" }}>Top Sites by Score</h2>
+      <h3 style={{ textAlign: "center" }}>Top Sites by Score</h3>
 
       <table className="ranking-table">
         <thead>
@@ -160,7 +160,26 @@ export default function RankingTable({
                   />
                 </td>
                 <td className="table-cell">{idx + 1}</td>
-                <td className="table-cell">{site.id}</td>
+                <td className="table-cell">
+  <button
+    type="button"
+    aria-label={`Select site ${site.id}`}
+    onClick={(event) => {
+      event.stopPropagation();
+      setSelectedFeature({ type: "site", id: site.id });
+    }}
+    style={{
+      background: "none",
+      font: "inherit",
+      color: "inherit",
+      border: 0,
+      padding: 2,
+      cursor: "pointer",
+    }}
+  >
+    {site.id}
+  </button>
+</td>
                 <td className="table-cell">{site.score.toFixed(3)}</td>
               </tr>
             ))
@@ -168,7 +187,7 @@ export default function RankingTable({
         </tbody>
       </table>
 
-      <span style={{ color: "rgb(var(--xlight))" }}>
+      <span style={{ color: "rgb(var(--light))" }}>
         {visibleSiteIDs &&
         visibleSiteIDs.length > 0 &&
         visibleSiteIDs.length < scoredSites.length

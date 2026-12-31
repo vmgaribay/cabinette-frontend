@@ -106,13 +106,15 @@ export default function FilteredMap({
   }, [currentTheme, themeRef]);
 
   return (
-    <div style={{ display: "flex", gap: 12 }}>
-      <div style={{ width: 330 }}>
-        <label className="multi-select-header" style={{ marginTop: 0 }}>
+    <div className="map-layout">
+      <div className="sidebar">
+        <label htmlFor ="parks-filter"className="multi-select-header" style={{ marginTop: 0 }}>
           Filter Site Visibility:
         </label>
         <BookmarksFilter />
         <select
+          id="parks-filter"
+          aria-describedby="park-filter-help"
           multiple
           data-tour="filter-select"
           value={filterUnitcodes}
@@ -136,7 +138,7 @@ export default function FilteredMap({
             marginTop: 4,
           }}
         >
-          <span style={{ fontSize: 14, color: `rgb(${colors.light}, 0.8)` }}>
+          <span id="park-filter-help" style={{ fontSize: 14, color: `rgb(${colors.light}, 0.8)` }}>
             Hold Ctrl (Windows) or Cmd (Mac) to choose multiple locations of
             interest.
           </span>
@@ -161,8 +163,9 @@ export default function FilteredMap({
       </div>
 
       <div
+        className="main-panel"
         data-tour="map"
-        style={{ flex: 1, height: 600, borderRadius: 16, overflow: "hidden" }}
+        style={{borderRadius: 16, overflow: "hidden" }}
       >
         {
           <DynamicMap

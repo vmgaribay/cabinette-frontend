@@ -146,6 +146,15 @@
   font-family: "Lucida Sans", "Perpetua", serif;
   padding: 0.25rem 0.5rem;
 }
+.drop-down option {
+  color: rgb(var(--light));
+  background-color: rgb(var(--dark));
+}
+
+.drop-down option:checked {
+  color: rgb(var(--dark));
+  background-color: rgb(var(--accent));
+}
 
 .spinner {
   width: 60px;
@@ -231,4 +240,46 @@
   border-radius: 12px;
   font-size: 12px;
   box-shadow: 0 2px 6px rgba(var(--dark), 0.15);
+}
+.map-layout {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  max-width: 80vw;
+  min-width: 0;
+}
+
+.map-layout .sidebar {
+  flex: 1 1 auto;
+  width: 330px;
+  flex: 0 0 330px;
+
+
+}
+
+.map-layout .main-panel {
+  flex: 1;
+  height: 600px;
+  min-width: 0;
+
+}
+
+@media (max-width: 750px) {
+  .map-layout {
+    flex-direction: column;
+  }
+
+  .map-layout .sidebar,
+  .map-layout .main-panel {
+    width: 100%;
+  }
+
+  .map-layout .sidebar {
+   flex: 0 0 auto;
+  }
+
+  .map-layout .main-panel {
+    flex: 0 0 400px;
+    height: 400px;
+  }
 }

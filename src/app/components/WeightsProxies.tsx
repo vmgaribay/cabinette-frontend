@@ -109,11 +109,12 @@ export default function WeightsProxies({
 }) {
   return (
     <div>
-      <h2>Adjustable Weights and Proxies</h2>
+      <h3>Adjustable Weights and Proxies</h3>
       <div className="proxy-row">
-        <label>Demand Weight: </label>
+        <label htmlFor="demand-weight">Demand Weight: </label>
         <span>{demandWeight}</span>
         <input
+          id="demand-weight"
           className="slider"
           type="range"
           min={0}
@@ -123,6 +124,7 @@ export default function WeightsProxies({
           onChange={(e) => setDemandWeight(Number(e.target.value))}
         />
         <select
+          id="demand-proxy"
           className="drop-down"
           value={demandProxy}
           onChange={(e) => setDemandProxy(e.target.value)}
@@ -134,6 +136,7 @@ export default function WeightsProxies({
           ))}
         </select>
         <select
+          id="demand-metric"
           className="drop-down"
           value={demandMetric}
           onChange={(e) => setDemandMetric(e.target.value)}
@@ -146,9 +149,10 @@ export default function WeightsProxies({
         </select>
       </div>
       <div className="proxy-row">
-        <label>Competition Weight: </label>
+        <label htmlFor="competition-weight">Competition Weight: </label>
         <span>{competitionWeight}</span>
         <input
+          id="competition-weight"
           className="slider"
           type="range"
           min={0}
@@ -158,6 +162,7 @@ export default function WeightsProxies({
           onChange={(e) => setCompetitionWeight(Number(e.target.value))}
         />
         <select
+          id="competition-proxy"
           className="drop-down"
           value={competitionProxy}
           onChange={(e) => setCompetitionProxy(e.target.value)}
@@ -170,9 +175,10 @@ export default function WeightsProxies({
         </select>
       </div>
       <div className="proxy-row">
-        <label>Proximity Weight: </label>
+        <label htmlFor ="proximity-weight">Proximity Weight: </label>
         <span>{proximityWeight}</span>
         <input
+          id="proximity-weight"
           className="slider"
           type="range"
           min={0}
@@ -182,6 +188,7 @@ export default function WeightsProxies({
           onChange={(e) => setProximityWeight(Number(e.target.value))}
         />
         <select
+          id="proximity-proxy"
           className="drop-down"
           value={proximityProxy}
           onChange={(e) => setProximityProxy(e.target.value)}
@@ -194,9 +201,10 @@ export default function WeightsProxies({
         </select>
       </div>
       <div className="proxy-row">
-        <label>Accessibility Weight: </label>
+        <label htmlFor="accessibility-weight">Accessibility Weight: </label>
         <span>{accessibilityWeight}</span>
         <input
+          id="accessibility-weight"
           className="slider"
           type="range"
           min={0}
